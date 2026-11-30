@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T01:50:42Z",
+  "updated_at": "2026-11-30T11:15:26Z",
   "user": {
     "id": 79133,
     "username": "YiFrank",
@@ -10,13 +10,32 @@
     "trust_level": 2,
     "created_at": "2026-06-11T03:58:40.084Z"
   },
-  "total_posts": 14,
+  "total_posts": 15,
   "excluded_posts": 1,
   "categories": {
-    "互动交流": 10,
+    "互动交流": 11,
     "问题求助": 4
   },
   "posts": [
+    {
+      "id": 606828,
+      "title": "来做题, 哈哈哈哈哈哈",
+      "created_at": "2026-11-30T08:41:35.679Z",
+      "last_posted_at": "2026-11-30T10:14:11.284Z",
+      "category_id": 11,
+      "category_name": "互动交流",
+      "tags": [],
+      "excerpt": "",
+      "image_url": "https://trae-forum-cdn.trae.com.cn/prod/optimized/4X/2/e/2/2e280197568c7bcf2a5bb59e7adc05331901f568_2_724x1024.jpeg",
+      "views": 27,
+      "like_count": 4,
+      "reply_count": 1,
+      "posts_count": 5,
+      "url": "https://forum.trae.cn/t/topic/606828",
+      "pinned": false,
+      "closed": false,
+      "archived": false
+    },
     {
       "id": 604645,
       "title": "你们的小东西会给你们推荐什么?",
@@ -104,7 +123,7 @@
       "excerpt": "收到什么都会先举个手, 开始回答了再放下~~:zany_face: :zany_face: :zany_face:",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/7/5/b755d6e8e956ac5ba17e75cee0d1aa66b2d14558.png",
       "views": 24,
-      "like_count": 6,
+      "like_count": 7,
       "reply_count": 1,
       "posts_count": 3,
       "url": "https://forum.trae.cn/t/topic/465723",
@@ -142,7 +161,7 @@
       "excerpt": "可恶365天的时候忘记截图了…",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/9/9/a/99a0fc89a030dfc62908e21186a2c573d95fd81b.png",
       "views": 98,
-      "like_count": 85,
+      "like_count": 86,
       "reply_count": 6,
       "posts_count": 21,
       "url": "https://forum.trae.cn/t/topic/465128",
@@ -198,7 +217,7 @@
       "tags": [],
       "excerpt": "我记得原来是200K的呀…啥时候改的呀…",
       "image_url": "",
-      "views": 89,
+      "views": 90,
       "like_count": 16,
       "reply_count": 3,
       "posts_count": 7,
@@ -217,7 +236,7 @@
       "tags": [],
       "excerpt": "TRAE CN \n版本: 3.4.6 \nVSCode 版本: 1.107.1 \n提交: 98887ff1d141ef416d686573fc06099618e43170 \n日期: 2026-10-21T06:44:48.664Z \nElec…",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/original/3X/c/6/c61095ddab4022044aa5ccb781e4347838fe3e7e.png",
-      "views": 59,
+      "views": 60,
       "like_count": 7,
       "reply_count": 3,
       "posts_count": 6,
@@ -274,7 +293,7 @@
       "tags": [],
       "excerpt": "你的运行环境（版本号「点击帮助-关于-复制」）： \n\nTRAE CN \n版本: 3.3.65 \nVSCode 版本: 1.107.1 \n提交: 2a1926816d08d71538a3de294bf301b26ac911e0 \n日期: 20…",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/original/3X/f/e/fe1a2874e9a9c02f9afb8d114e3483547ed9ae10.png",
-      "views": 178,
+      "views": 179,
       "like_count": 7,
       "reply_count": 1,
       "posts_count": 5,
@@ -285,9 +304,9 @@
     }
   ],
   "_quality": {
-    "raw_fetched": 15,
-    "valid_posts": 14,
-    "total_posts": 14,
+    "raw_fetched": 16,
+    "valid_posts": 15,
+    "total_posts": 15,
     "stale_candidate_ids": [],
     "issues": {
       "missing_title": 0,
