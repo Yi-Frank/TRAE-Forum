@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:25:16Z",
+  "updated_at": "2026-12-01T18:51:32Z",
   "user": {
     "id": 79133,
     "username": "YiFrank",
@@ -10,13 +10,32 @@
     "trust_level": 2,
     "created_at": "2026-06-11T03:58:40.084Z"
   },
-  "total_posts": 15,
+  "total_posts": 16,
   "excluded_posts": 1,
   "categories": {
-    "互动交流": 11,
-    "问题求助": 4
+    "问题求助": 5,
+    "互动交流": 11
   },
   "posts": [
+    {
+      "id": 607062,
+      "title": "使用新版Trae宝的关于提问的一点小问题",
+      "created_at": "2026-12-01T04:16:47.166Z",
+      "last_posted_at": "2026-12-01T07:22:15.623Z",
+      "category_id": 7,
+      "category_name": "问题求助",
+      "tags": [],
+      "excerpt": "你的运行环境（版本号「点击帮助-关于-复制」）： \n\nTRAE CN \n版本: 3.4.27 \n提交: 3b8ec9f1b9d11650531eb849fd749f4afc3d710d \n日期: 2026-11-28T12:14:47.05…",
+      "image_url": "https://trae-forum-cdn.trae.com.cn/prod/optimized/4X/a/3/e/a3e1c8cbd6301967519c0344357a396c62b3a907_2_1024x640.png",
+      "views": 32,
+      "like_count": 14,
+      "reply_count": 4,
+      "posts_count": 7,
+      "url": "https://forum.trae.cn/t/topic/607062",
+      "pinned": false,
+      "closed": false,
+      "archived": false
+    },
     {
       "id": 606828,
       "title": "来做题, 哈哈哈哈哈哈",
@@ -27,8 +46,8 @@
       "tags": [],
       "excerpt": "",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/optimized/4X/2/e/2/2e280197568c7bcf2a5bb59e7adc05331901f568_2_724x1024.jpeg",
-      "views": 29,
-      "like_count": 4,
+      "views": 39,
+      "like_count": 9,
       "reply_count": 1,
       "posts_count": 5,
       "url": "https://forum.trae.cn/t/topic/606828",
@@ -160,7 +179,7 @@
       "tags": [],
       "excerpt": "可恶365天的时候忘记截图了…",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/9/9/a/99a0fc89a030dfc62908e21186a2c573d95fd81b.png",
-      "views": 98,
+      "views": 101,
       "like_count": 86,
       "reply_count": 6,
       "posts_count": 21,
@@ -217,7 +236,7 @@
       "tags": [],
       "excerpt": "我记得原来是200K的呀…啥时候改的呀…",
       "image_url": "",
-      "views": 91,
+      "views": 93,
       "like_count": 16,
       "reply_count": 3,
       "posts_count": 7,
@@ -236,7 +255,7 @@
       "tags": [],
       "excerpt": "TRAE CN \n版本: 3.4.6 \nVSCode 版本: 1.107.1 \n提交: 98887ff1d141ef416d686573fc06099618e43170 \n日期: 2026-10-21T06:44:48.664Z \nElec…",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/original/3X/c/6/c61095ddab4022044aa5ccb781e4347838fe3e7e.png",
-      "views": 63,
+      "views": 67,
       "like_count": 7,
       "reply_count": 3,
       "posts_count": 6,
@@ -274,7 +293,7 @@
       "tags": [],
       "excerpt": "你的运行环境（版本号「点击帮助-关于-复制」）： \n\nCN 3.4.2 \n\n问题描述（你遇到了什么问题？）： \n\n在运行任务后, 在回收站会有大量文件, 基本上都是关于工作区内的文件…是沙箱环境做的么? 主要是量级很大, 并且文件数量非常之…",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/7/a/7afcaaa3103ba3057479fe5bcd9a3ea8e2d684d3_2_1024x751.png",
-      "views": 131,
+      "views": 132,
       "like_count": 36,
       "reply_count": 10,
       "posts_count": 12,
@@ -304,9 +323,9 @@
     }
   ],
   "_quality": {
-    "raw_fetched": 16,
-    "valid_posts": 15,
-    "total_posts": 15,
+    "raw_fetched": 17,
+    "valid_posts": 16,
+    "total_posts": 16,
     "stale_candidate_ids": [],
     "issues": {
       "missing_title": 0,
