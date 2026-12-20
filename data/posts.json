@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:58:49Z",
+  "updated_at": "2026-12-20T00:34:35Z",
   "user": {
     "id": 79133,
     "username": "YiFrank",
@@ -160,7 +160,7 @@
       "tags": [],
       "excerpt": "似乎速度和dsapi差不多了",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/6/d/d/6dd94fd6be387662a04bae9f90c32e65db4893c0.png",
-      "views": 142,
+      "views": 143,
       "like_count": 78,
       "reply_count": 4,
       "posts_count": 17,
@@ -312,7 +312,7 @@
       "tags": [],
       "excerpt": "TRAE CN \n版本: 3.4.6 \nVSCode 版本: 1.107.1 \n提交: 98887ff1d141ef416d686573fc06099618e43170 \n日期: 2026-10-21T06:44:48.664Z \nElec…",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/original/3X/c/6/c61095ddab4022044aa5ccb781e4347838fe3e7e.png",
-      "views": 119,
+      "views": 120,
       "like_count": 9,
       "reply_count": 3,
       "posts_count": 6,
@@ -350,7 +350,7 @@
       "tags": [],
       "excerpt": "你的运行环境（版本号「点击帮助-关于-复制」）： \n\nCN 3.4.2 \n\n问题描述（你遇到了什么问题？）： \n\n在运行任务后, 在回收站会有大量文件, 基本上都是关于工作区内的文件…是沙箱环境做的么? 主要是量级很大, 并且文件数量非常之…",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/7/a/7afcaaa3103ba3057479fe5bcd9a3ea8e2d684d3_2_1024x751.png",
-      "views": 174,
+      "views": 176,
       "like_count": 42,
       "reply_count": 10,
       "posts_count": 12,
