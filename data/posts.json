@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:56:19Z",
+  "updated_at": "2026-12-22T13:45:07Z",
   "user": {
     "id": 79133,
     "username": "YiFrank",
@@ -27,7 +27,7 @@
       "tags": [],
       "excerpt": "MIT + NO CLAUDE License (MITNC-1.0)\nSPDX-License-Identifier: LicenseRef-MITNC-1.0\n\nCopyright (c) 2026 The Shop\n\nPermis…",
       "image_url": "",
-      "views": 87,
+      "views": 92,
       "like_count": 30,
       "reply_count": 2,
       "posts_count": 6,
@@ -388,7 +388,7 @@
       "tags": [],
       "excerpt": "你的运行环境（版本号「点击帮助-关于-复制」）： \n\nTRAE CN \n版本: 3.3.65 \nVSCode 版本: 1.107.1 \n提交: 2a1926816d08d71538a3de294bf301b26ac911e0 \n日期: 20…",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/original/3X/f/e/fe1a2874e9a9c02f9afb8d114e3483547ed9ae10.png",
-      "views": 208,
+      "views": 209,
       "like_count": 8,
       "reply_count": 1,
       "posts_count": 5,
