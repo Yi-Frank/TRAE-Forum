@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:05:11Z",
+  "updated_at": "2026-12-23T22:40:16Z",
   "user": {
     "id": 79133,
     "username": "YiFrank",
@@ -27,7 +27,7 @@
       "tags": [],
       "excerpt": "MIT + NO CLAUDE License (MITNC-1.0)\nSPDX-License-Identifier: LicenseRef-MITNC-1.0\n\nCopyright (c) 2026 The Shop\n\nPermis…",
       "image_url": "",
-      "views": 104,
+      "views": 105,
       "like_count": 30,
       "reply_count": 2,
       "posts_count": 6,
@@ -217,7 +217,7 @@
       "tags": [],
       "excerpt": "收到什么都会先举个手, 开始回答了再放下~~:zany_face: :zany_face: :zany_face:",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/7/5/b755d6e8e956ac5ba17e75cee0d1aa66b2d14558.png",
-      "views": 55,
+      "views": 56,
       "like_count": 8,
       "reply_count": 1,
       "posts_count": 3,
@@ -369,7 +369,7 @@
       "tags": [],
       "excerpt": "你的运行环境（版本号「点击帮助-关于-复制」）： \n\nCN 3.4.2 \n\n问题描述（你遇到了什么问题？）： \n\n在运行任务后, 在回收站会有大量文件, 基本上都是关于工作区内的文件…是沙箱环境做的么? 主要是量级很大, 并且文件数量非常之…",
       "image_url": "https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/7/a/7afcaaa3103ba3057479fe5bcd9a3ea8e2d684d3_2_1024x751.png",
-      "views": 178,
+      "views": 179,
       "like_count": 42,
       "reply_count": 10,
       "posts_count": 12,
